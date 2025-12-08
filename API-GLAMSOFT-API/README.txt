@@ -83,4 +83,4 @@ Se envían notificaciones internas.
 
 Respuesta JSON → 201 Created.
 
-Si quieres, puedo hacer una versión más corta todavía, o agregarle emojis, badges, o una tabla de endpoints. ¿Quieres otra versión?
+Si quieres, puedo hacer una versión más corta todavía, o agregarle emojis, badges, o una tabla de endpoints.
